@@ -1,6 +1,6 @@
 # MAC Address Changer
 
-This Python script enables penetration testers to easily change the MAC address of a specified network interface on a Linux device. Changing the MAC address can be useful for a variety of purposes, including enhancing privacy, bypassing MAC address filters, and evading detection.
+This Python script enables penetration testers to easily change the MAC address of a specified network interface on a Linux device. Changing the MAC address can be useful for a variety of purposes, such as bypassing MAC address filters or evading detection.
 
 ## Features
 
